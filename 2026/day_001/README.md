@@ -16,6 +16,7 @@ to IO and other factors.
 
 ## Participants (with solutions for day 1)
 
+- [lanjian](https://github.com/lanjian/aoc-2026) (rust)
 - [mattcl](https://github.com/mattcl/aoc2026) (rust)
 
 
@@ -23,7 +24,8 @@ to IO and other factors.
 
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-mattcl | 474.8 ± 164.5 | 0.0 | 1057.1 | 1.00 |
+| mattcl | input-mattcl | 421.1 ± 189.5 | 0.0 | 1002.7 | 1.00 |
+| lanjian | input-mattcl | 513.3 ± 161.7 | 0.0 | 1172.6 | 1.22 ± 0.67 |
 
 
 ## Inputs -> Solutions
