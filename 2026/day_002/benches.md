@@ -1,6 +1,6 @@
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| lanjian | input-mattcl | 328.3 ± 188.0 | 0.0 | 926.9 | 1.00 |
-| mattcl | input-lanjian | 331.4 ± 151.1 | 0.0 | 1032.2 | 1.01 ± 0.74 |
-| mattcl | input-mattcl | 369.2 ± 154.9 | 0.0 | 962.4 | 1.12 ± 0.80 |
-| lanjian | input-lanjian | 370.1 ± 189.1 | 0.0 | 975.3 | 1.13 ± 0.87 |
+| lanjian | input-lanjian | 276.2 ± 184.7 | 0.0 | 561.4 | 1.00 |
+| mattcl | input-lanjian | 333.1 ± 167.6 | 0.0 | 901.9 | 1.21 ± 1.01 |
+| mattcl | input-mattcl | 343.9 ± 147.1 | 0.0 | 564.8 | 1.25 ± 0.99 |
+| lanjian | input-mattcl | 348.1 ± 141.2 | 0.0 | 546.1 | 1.26 ± 0.99 |
