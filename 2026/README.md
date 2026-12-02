@@ -22,4 +22,5 @@ There are some spec-compliant templates you can use as starting points:
 
 ## Participants for 2026
 
+- [lanjian](https://github.com/lanjian/aoc-2026) (rust)
 - [mattcl](https://github.com/mattcl/aoc2026) (rust)
