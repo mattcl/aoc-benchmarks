@@ -24,10 +24,10 @@ to IO and other factors.
 
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-mattcl | 424.6 ± 175.9 | 0.0 | 1128.1 | 1.00 |
-| mattcl | input-lanjian | 431.0 ± 190.0 | 0.0 | 1034.7 | 1.02 ± 0.61 |
-| lanjian | input-lanjian | 509.9 ± 190.2 | 0.0 | 984.1 | 1.20 ± 0.67 |
-| lanjian | input-mattcl | 518.9 ± 193.0 | 0.0 | 1048.6 | 1.22 ± 0.68 |
+| mattcl | input-mattcl | 441.0 ± 145.5 | 0.0 | 641.1 | 1.00 |
+| mattcl | input-lanjian | 456.1 ± 159.3 | 0.0 | 1007.2 | 1.03 ± 0.50 |
+| lanjian | input-mattcl | 518.9 ± 180.5 | 0.0 | 1028.5 | 1.18 ± 0.56 |
+| lanjian | input-lanjian | 542.6 ± 148.2 | 0.0 | 1002.4 | 1.23 ± 0.53 |
 
 
 ## Inputs -> Solutions
