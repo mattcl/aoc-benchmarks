@@ -25,15 +25,15 @@ to IO and other factors.
 
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| kcen | input-lanjian | 372.5 ± 188.5 | 0.0 | 766.0 | 1.00 |
-| kcen | input-kcen | 399.1 ± 159.7 | 0.0 | 1030.5 | 1.07 ± 0.69 |
-| kcen | input-mattcl | 403.9 ± 164.6 | 0.0 | 990.7 | 1.08 ± 0.70 |
-| mattcl | input-mattcl | 435.3 ± 166.9 | 0.0 | 741.7 | 1.17 ± 0.74 |
-| mattcl | input-kcen | 447.0 ± 192.3 | 0.0 | 1040.6 | 1.20 ± 0.80 |
-| mattcl | input-lanjian | 454.2 ± 153.0 | 0.0 | 919.8 | 1.22 ± 0.74 |
-| lanjian | input-lanjian | 487.9 ± 204.7 | 0.0 | 1045.6 | 1.31 ± 0.86 |
-| lanjian | input-mattcl | 523.7 ± 177.2 | 0.0 | 988.9 | 1.41 ± 0.86 |
-| lanjian | input-kcen | 567.8 ± 160.7 | 30.4 | 953.2 | 1.52 ± 0.88 |
+| mattcl | input-mattcl | 411.8 ± 188.7 | 0.0 | 895.3 | 1.00 |
+| kcen | input-lanjian | 415.3 ± 162.7 | 0.0 | 828.0 | 1.01 ± 0.61 |
+| kcen | input-mattcl | 425.7 ± 153.5 | 0.0 | 1018.8 | 1.03 ± 0.60 |
+| kcen | input-kcen | 427.5 ± 167.2 | 0.0 | 1047.4 | 1.04 ± 0.63 |
+| mattcl | input-kcen | 458.7 ± 199.0 | 0.0 | 1317.7 | 1.11 ± 0.70 |
+| mattcl | input-lanjian | 459.0 ± 171.8 | 0.0 | 1039.8 | 1.11 ± 0.66 |
+| lanjian | input-kcen | 515.6 ± 180.7 | 0.0 | 968.0 | 1.25 ± 0.72 |
+| lanjian | input-lanjian | 519.8 ± 182.1 | 0.0 | 1173.1 | 1.26 ± 0.73 |
+| lanjian | input-mattcl | 537.4 ± 180.7 | 0.0 | 1018.8 | 1.31 ± 0.74 |
 
 
 ## Inputs -> Solutions

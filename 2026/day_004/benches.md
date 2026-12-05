@@ -1,3 +1,3 @@
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-mattcl | 948.9 ± 125.4 | 364.1 | 1344.6 | 1.00 |
+| mattcl | input-mattcl | 972.1 ± 129.3 | 516.7 | 1417.9 | 1.00 |
