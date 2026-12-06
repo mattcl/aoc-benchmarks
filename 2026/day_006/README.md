@@ -23,7 +23,7 @@ to IO and other factors.
 
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-mattcl | 921.7 ± 159.4 | 314.3 | 1618.5 | 1.00 |
+| mattcl | input-mattcl | 976.0 ± 143.8 | 383.9 | 1476.7 | 1.00 |
 
 
 ## Inputs -> Solutions
