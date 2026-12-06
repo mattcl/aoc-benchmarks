@@ -21,9 +21,9 @@ to IO and other factors.
 
 ## Benchmarks with officially generated inputs
 
-| Participant | Input | Mean [ms] | Min [ms] | Max [ms] | Relative |
+| Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-mattcl | 1.0 ± 0.1 | 0.3 | 1.5 | 1.00 |
+| mattcl | input-mattcl | 975.0 ± 170.3 | 360.5 | 1558.5 | 1.00 |
 
 
 ## Inputs -> Solutions
