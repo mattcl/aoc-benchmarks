@@ -1,11 +1,11 @@
 | Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| kcen | input-mattcl | 401.1 ± 150.3 | 0.0 | 936.0 | 1.00 |
-| kcen | input-kcen | 413.4 ± 153.8 | 0.0 | 953.1 | 1.03 ± 0.54 |
-| mattcl | input-kcen | 423.2 ± 168.2 | 0.0 | 862.8 | 1.06 ± 0.58 |
-| mattcl | input-mattcl | 427.8 ± 200.9 | 0.0 | 1076.0 | 1.07 ± 0.64 |
-| kcen | input-lanjian | 437.3 ± 146.6 | 0.0 | 1020.6 | 1.09 ± 0.55 |
-| mattcl | input-lanjian | 440.4 ± 164.6 | 0.0 | 940.8 | 1.10 ± 0.58 |
-| lanjian | input-kcen | 504.5 ± 165.1 | 0.0 | 1045.2 | 1.26 ± 0.63 |
-| lanjian | input-mattcl | 505.5 ± 167.1 | 0.0 | 1006.0 | 1.26 ± 0.63 |
-| lanjian | input-lanjian | 540.0 ± 158.6 | 0.0 | 1105.9 | 1.35 ± 0.64 |
+| kcen | input-mattcl | 427.5 ± 177.4 | 0.0 | 971.9 | 1.00 |
+| mattcl | input-mattcl | 433.9 ± 172.9 | 0.0 | 694.5 | 1.01 ± 0.58 |
+| kcen | input-lanjian | 437.6 ± 164.9 | 0.0 | 997.0 | 1.02 ± 0.57 |
+| mattcl | input-kcen | 445.4 ± 195.0 | 0.0 | 1109.2 | 1.04 ± 0.63 |
+| kcen | input-kcen | 446.2 ± 163.6 | 0.0 | 1026.1 | 1.04 ± 0.58 |
+| mattcl | input-lanjian | 476.5 ± 180.4 | 0.0 | 1098.7 | 1.11 ± 0.63 |
+| lanjian | input-mattcl | 543.6 ± 186.6 | 0.0 | 1134.5 | 1.27 ± 0.68 |
+| lanjian | input-lanjian | 551.9 ± 168.2 | 0.0 | 1284.2 | 1.29 ± 0.66 |
+| lanjian | input-kcen | 559.8 ± 154.1 | 0.0 | 946.2 | 1.31 ± 0.65 |
