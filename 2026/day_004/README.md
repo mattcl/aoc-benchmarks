@@ -16,18 +16,21 @@ to IO and other factors.
 
 ## Participants (with solutions for day 4)
 
+- [kcen](https://github.com/kcen/aoc2026) (odin)
 - [lanjian](https://github.com/lanjian/aoc-2026) (rust)
 - [mattcl](https://github.com/mattcl/aoc2026) (rust)
 
 
 ## Benchmarks with officially generated inputs
 
-| Participant | Input | Mean [ms] | Min [ms] | Max [ms] | Relative |
+| Participant | Input | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|:---|---:|---:|---:|---:|
-| mattcl | input-lanjian | 1.0 ± 0.1 | 0.5 | 1.5 | 1.00 |
-| mattcl | input-mattcl | 1.0 ± 0.2 | 0.4 | 2.9 | 1.04 ± 0.28 |
-| lanjian | input-mattcl | 3.3 ± 0.5 | 1.8 | 4.0 | 3.41 ± 0.71 |
-| lanjian | input-lanjian | 4.0 ± 0.4 | 2.8 | 5.0 | 4.19 ± 0.77 |
+| kcen | input-lanjian | 891.8 ± 155.2 | 187.1 | 1472.0 | 1.00 |
+| mattcl | input-lanjian | 951.9 ± 157.7 | 44.6 | 1209.0 | 1.07 ± 0.26 |
+| mattcl | input-mattcl | 972.0 ± 170.5 | 89.2 | 1562.5 | 1.09 ± 0.27 |
+| kcen | input-mattcl | 973.0 ± 194.5 | 209.2 | 1628.0 | 1.09 ± 0.29 |
+| lanjian | input-mattcl | 3251.9 ± 480.9 | 1736.5 | 4026.4 | 3.65 ± 0.83 |
+| lanjian | input-lanjian | 4046.6 ± 381.7 | 3087.7 | 4908.5 | 4.54 ± 0.90 |
 
 
 ## Inputs -> Solutions
